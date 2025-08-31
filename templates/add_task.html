@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Task</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h2>Add Task</h2>
+        <form method="post" class="form-flex">
+            <div class="form-group">
+                <label for="description">Description</label>
+                <input id="description" name="description" required>
+            </div>
+            <div class="actions">
+                <button type="submit">Add</button>
+            </div>
+        </form>
+        <a class="login-link" href="{{ url_for('tasks.tasks') }}">Back to Tasks</a>
+    </div>
+</body>
+</html>

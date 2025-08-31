@@ -1,0 +1,14 @@
+{
+  "Adesh": {
+    "username": "Adesh",
+    "password_hash": "scrypt:32768:8:1$zL5SQAOd34Ivtx4u$144cca27988f5e07c0ecf3227ebffce14548ff66ab74a44b9a0f64e766db20be94b0c821a38b3ea00483dbcd835a694195d56b434ddd8032eb57e24930146638"
+  },
+  "Adesh2": {
+    "username": "Adesh2",
+    "password_hash": "scrypt:32768:8:1$RQrbHzyEaBM3PPYS$602280904783ab141e61d758c4c0af229b28fc5b13e8ab1dda20e3c5b21e1f46bb29f8d2f2178942b2aa02611bded1f069d3caec4b3942eb9501cc3145e0d63d"
+  },
+  "adesh": {
+    "username": "adesh",
+    "password_hash": "scrypt:32768:8:1$dVXLtgmGhRYPWL4T$9b71b303125a39c3b97a285b2fcc6c79be5e3da776d4ff1404aac5b1e8d88b9a76c233742d800caf0cf327b4a0dc95d69b4674fd14818fa0adb3b3a40bfb5abb"
+  }
+}
